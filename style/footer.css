@@ -183,15 +183,15 @@ footer {
           align-items: center;
           -ms-flex-wrap: wrap;
           flex-wrap: wrap; }
-          footer .footer__wrapper .footer__bottom-area .footer__partners .footer__rogo-wrapper .logo__jbi {
+          footer .footer__wrapper .footer__bottom-area .footer__partners .footer__logo-wrapper .logo__jbi {
             height: 32px; }
-          footer .footer__wrapper .footer__bottom-area .footer__partners .footer__rogo-wrapper .logo__ddbj {
-            height: 42px;
+          footer .footer__wrapper .footer__bottom-area .footer__partners .footer__logo-wrapper .logo__bsi {
+            height: 32px;
             margin-left: 62px; }
-          footer .footer__wrapper .footer__bottom-area .footer__partners .footer__rogo-wrapper .logo__nbdc {
+          footer .footer__wrapper .footer__bottom-area .footer__partners .footer__logo-wrapper .logo__nbdc {
             height: 44px;
             margin-top: 20px; }
-          footer .footer__wrapper .footer__bottom-area .footer__partners .footer__rogo-wrapper .logo__pdbj {
+          footer .footer__wrapper .footer__bottom-area .footer__partners .footer__logo-wrapper .logo__pdbj {
             height: 41px;
             margin-left: 50px;
             margin-top: 20px; }
