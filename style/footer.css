@@ -287,8 +287,3 @@ footer {
       -o-object-fit: cover;
       object-fit: cover; }
 
-/* BSI logo */
-.logo__bsi {
-  height: 32px;
-  width: auto;
-}
